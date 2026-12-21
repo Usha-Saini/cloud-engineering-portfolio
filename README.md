@@ -2,9 +2,6 @@
 
 A cloud-hosted personal portfolio built using AWS services, serverless architecture, and automated CI/CD deployment. This project demonstrates hands-on implementation of AWS cloud infrastructure, serverless computing, deployment automation, and cloud security.
 
-🌐 **Live Website:** [View Portfolio](https://d1vc4sqm0xzp5z.cloudfront.net)
-
-💻 **GitHub Repository:** [Cloud Engineering Portfolio](https://github.com/Usha-Saini/cloud-engineering-portfolio)
 
 ---
 
