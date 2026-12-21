@@ -184,6 +184,11 @@ The following screenshots demonstrate the actual AWS infrastructure and deployme
 
 ![GitHub Actions](screenshots/06-github-actions-cicd.png)
 
+## Live Portfolio Demo
+
+[Watch Portfolio Demo](screenshots/portfolio-demo.mp4)
+
+🌐 Live Website: https://usha-saini.github.io/cloud-engineering-portfolio/
 ---
 
 ## 📁 Repository Structure
